@@ -5,7 +5,7 @@ on:
     branches:
       - main 
 job:
-  my first job:
+  my-first-job:
     runs-on: ubuntu-latest
 
     steps:
