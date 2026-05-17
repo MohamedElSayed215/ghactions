@@ -10,4 +10,8 @@ jobs:
 
     steps:
       - name: print hello to the first workflow 
-        run : echo "hello first workflow"   
+        run : echo "hello first workflow"
+      - name: checkout the repo 
+        uses: actions/checkout@v6.0.2
+      - name: list all files 
+        run: ls -al
